@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".HomeIcon">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_marginTop="30sp"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Greeting -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hi! Sahbaz"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_weight="1"/>
+
+                <ImageView
+                    android:id="@+id/menu"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/user"
+                    android:scaleType="fitXY"
+                    android:padding="8dp" />
+            </LinearLayout>
+
+            <!-- Search Bar -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardElevation="10dp"
+                app:cardCornerRadius="12dp"
+                android:layout_marginBottom="16dp">
+
+                <androidx.appcompat.widget.SearchView
+                    android:id="@+id/searchview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:queryHint="Search here..."
+                    app:iconifiedByDefault="false"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                                android:layout_width="match_parent"
+                                                android:layout_height="0dp"
+                                                android:layout_weight="1"
+                                                android:id="@+id/recycleView"
+                                                android:visibility="gone"
+                                />
+
+                        <!-- Banner Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="16dp"
+                android:layout_marginTop="20sp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:background="#7F619EF1"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:layout_marginLeft="16dp"
+                        android:src="@drawable/image2" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MindMED"
+                        android:textColor="@color/white"
+                        android:textSize="36sp"
+                        android:textStyle="bold"
+                        android:layout_marginLeft="16dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Grid Layout for Features -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:layout_marginTop="18dp"
+                android:rowCount="2"
+                android:padding="4dp">
+
+                <!-- Repeat this block for each feature -->
+                <LinearLayout
+                    android:id="@+id/motivation_qotes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_margin="8dp">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="100dp"
+                        android:layout_height="140dp"
+                        app:cardElevation="6dp"
+                        app:cardCornerRadius="10dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="100dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/reach" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Motivation"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+
+
+                <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:id="@+id/anxiety"
+                                        android:layout_margin="10dp">
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="100dp"
+                                            android:layout_height="140dp"
+                                            app:cardElevation="8dp"
+                                            app:cardCornerRadius="10dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="100dp"
+                                                    android:scaleType="fitXY"
+                                                    android:src="@drawable/headache" />
+
+                                                <TextView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="Relief"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold"
+                                                    android:gravity="center" />
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+
+                                    <!-- 3. Medicine -->
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:id="@+id/call"
+                                        android:layout_margin="10dp">
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="100dp"
+                                            android:layout_height="140dp"
+                                            app:cardElevation="8dp"
+                                            app:cardCornerRadius="10dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="100dp"
+                                                    android:scaleType="fitXY"
+                                                    android:src="@drawable/ambulance" />
+
+                                                <TextView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="Ambulance"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold"
+                                                    android:gravity="center" />
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+
+                                    <!-- 4. Medicine 2 -->
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:id="@+id/remainder"
+                                        android:layout_margin="10dp">
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="100dp"
+                                            android:layout_height="140dp"
+                                            app:cardElevation="8dp"
+                                            app:cardCornerRadius="10dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="85dp"
+                                                    android:layout_height="100dp"
+                                                    android:layout_gravity="center"
+                                                    android:src="@drawable/reminder" />
+
+                                                <TextView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="Reminder"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold"
+                                                    android:gravity="center" />
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+
+                                    <!-- 5. Medicine 3 -->
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:id="@+id/mood_tracker"
+                                        android:layout_margin="10dp">
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="100dp"
+                                            android:layout_height="140dp"
+                                            app:cardElevation="8dp"
+                                            app:cardCornerRadius="10dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="100dp"
+                                                    android:scaleType="fitXY"
+                                                    android:src="@drawable/dial" />
+
+                                                <TextView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="Mood!"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold"
+                                                    android:gravity="center" />
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+
+
+
+
+                                    <LinearLayout
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:id="@+id/plan_home"
+                                        android:layout_margin="10dp">
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="100dp"
+                                            android:layout_height="140dp"
+                                            app:cardElevation="8dp"
+                                            app:cardCornerRadius="10dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="100dp"
+                                                    android:layout_height="100dp"
+                                                    android:scaleType="fitXY"
+                                                    android:src="@drawable/document" />
+
+                                                <TextView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="wrap_content"
+                                                    android:text="Plan"
+                                                    android:textSize="18sp"
+                                                    android:textStyle="bold"
+                                                    android:gravity="center" />
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+
+                <!-- Add other feature blocks (Anxiety, Ambulance etc.) here using same structure -->
+
+            </GridLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+<!--    <ScrollView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        >-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            >-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal"-->
+<!--                >-->
+
+
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Hi! Sahbaz"-->
+<!--                android:textSize="30sp"-->
+<!--                android:layout_marginStart="10sp"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:textStyle="bold"-->
+<!--                android:layout_marginTop="30sp"-->
+
+<!--                />-->
+<!--            <ImageView-->
+<!--                                android:layout_width="60dp"-->
+<!--                                android:layout_height="60dp"-->
+<!--                                android:scaleType="fitXY"-->
+<!--                                android:padding="12dp"-->
+<!--                android:layout_marginTop="28sp"-->
+<!--                android:layout_marginLeft="200dp"-->
+<!--                android:id="@+id/menu"-->
+
+<!--                                android:src="@drawable/user"-->
+<!--/>-->
+
+<!--            </LinearLayout>-->
+
+
+
+
+
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical"-->
+<!--                >-->
+
+<!--                <com.google.android.material.card.MaterialCardView-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    app:cardCornerRadius="8dp"-->
+<!--                    app:cardElevation="12dp"-->
+<!--                    android:id="@+id/meterialCard"-->
+<!--                    app:cardUseCompatPadding="true"-->
+
+
+<!--                    >-->
+
+<!--                    <androidx.appcompat.widget.SearchView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        app:queryHint="Search here ..."-->
+<!--                        android:id="@+id/searchview"-->
+
+<!--                        app:iconifiedByDefault="false"-->
+<!--                        app:queryBackground="@color/transparent"-->
+<!--                        />-->
+<!--                </com.google.android.material.card.MaterialCardView>-->
+
+
+<!--                <androidx.recyclerview.widget.RecyclerView-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="0dp"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:id="@+id/recycleView"-->
+<!--                    android:visibility="gone"-->
+
+<!--                    />-->
+
+
+<!--            </LinearLayout>-->
+
+
+
+
+
+<!--&lt;!&ndash;            <LinearLayout&ndash;&gt;-->
+<!--&lt;!&ndash;                android:layout_width="match_parent"&ndash;&gt;-->
+<!--&lt;!&ndash;                android:layout_height="wrap_content"&ndash;&gt;-->
+<!--&lt;!&ndash;                android:orientation="vertical"&ndash;&gt;-->
+<!--&lt;!&ndash;                android:layout_marginTop="10dp"&ndash;&gt;-->
+<!--&lt;!&ndash;                >&ndash;&gt;-->
+<!--&lt;!&ndash;                <com.google.android.material.imageview.ShapeableImageView&ndash;&gt;-->
+<!--&lt;!&ndash;                    android:layout_width="match_parent"&ndash;&gt;-->
+<!--&lt;!&ndash;                    android:layout_height="220dp"&ndash;&gt;-->
+<!--&lt;!&ndash;                    android:src="@drawable/mindness"&ndash;&gt;-->
+<!--&lt;!&ndash;                    android:scaleType="fitXY"&ndash;&gt;-->
+
+
+<!--&lt;!&ndash;                    android:layout_marginHorizontal="16dp"&ndash;&gt;-->
+<!--&lt;!&ndash;                    app:shapeAppearanceOverlay="@style/circleImage"&ndash;&gt;-->
+
+
+<!--&lt;!&ndash;                    />&ndash;&gt;-->
+
+
+<!--&lt;!&ndash;            </LinearLayout>&ndash;&gt;-->
+
+<!--<LinearLayout-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:orientation="vertical">-->
+
+<!--            <com.google.android.material.card.MaterialCardView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="180dp"-->
+<!--                android:elevation="8dp"-->
+<!--                app:cardElevation="10dp"-->
+<!--                app:cardCornerRadius="20sp"-->
+<!--                android:layout_marginHorizontal="16dp"-->
+
+
+<!--                >-->
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="200dp"-->
+<!--                    android:orientation="horizontal"-->
+<!--                    android:background="#7F619EF1"-->
+
+<!--                    >-->
+<!--                    <ImageView-->
+<!--                        android:layout_width="100dp"-->
+<!--                        android:layout_height="200dp"-->
+<!--                        android:src="@drawable/image2"-->
+<!--                        android:layout_marginLeft="40sp"-->
+<!--                        android:layout_marginTop="-20sp"-->
+
+<!--                        />-->
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="200dp"-->
+<!--                        android:text="MindMED"-->
+<!--                        android:fontFamily=""-->
+<!--                        android:layout_marginLeft="-60sp"-->
+<!--                        android:textStyle="bold"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:gravity="center"-->
+<!--                        android:layout_marginTop="-20sp"-->
+<!--                        android:textSize="40sp"-->
+<!--                        />-->
+
+<!--                </LinearLayout>-->
+
+
+<!--            </com.google.android.material.card.MaterialCardView>-->
+<!--        </LinearLayout>-->
+
+
+<!--        </LinearLayout>-->
+
+
+
+
+<!--            <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--                xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_gravity="center"-->
+<!--                android:layout_height="match_parent">-->
+
+<!--                <GridLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:columnCount="3"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:layout_marginLeft="10sp"-->
+<!--                    android:rowCount="2"-->
+<!--                    android:layout_marginTop="10dp"-->
+<!--                    android:orientation="horizontal"-->
+<!--                    android:padding="8dp">-->
+
+<!--                    &lt;!&ndash; 1. Water &ndash;&gt;-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/motivation_qotes"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp"-->
+<!--                            android:id="@+id/water">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:scaleType="fitXY"-->
+<!--                                    android:src="@drawable/reach" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Motivation"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+<!--                    &lt;!&ndash; 2. Meal &ndash;&gt;-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/anxiety"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:scaleType="fitXY"-->
+<!--                                    android:src="@drawable/headache" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Relief"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+<!--                    &lt;!&ndash; 3. Medicine &ndash;&gt;-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/call"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:scaleType="fitXY"-->
+<!--                                    android:src="@drawable/ambulance" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Ambulance"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+<!--                    &lt;!&ndash; 4. Medicine 2 &ndash;&gt;-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/remainder"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="85dp"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:layout_gravity="center"-->
+<!--                                    android:src="@drawable/reminder" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Reminder"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+<!--                    &lt;!&ndash; 5. Medicine 3 &ndash;&gt;-->
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/mood_tracker"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:scaleType="fitXY"-->
+<!--                                    android:src="@drawable/dial" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Mood!"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+
+
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="vertical"-->
+<!--                        android:id="@+id/plan_home"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <androidx.cardview.widget.CardView-->
+<!--                            android:layout_width="100dp"-->
+<!--                            android:layout_height="140dp"-->
+<!--                            app:cardElevation="8dp"-->
+<!--                            app:cardCornerRadius="10dp">-->
+
+<!--                            <LinearLayout-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:orientation="vertical">-->
+
+<!--                                <ImageView-->
+<!--                                    android:layout_width="100dp"-->
+<!--                                    android:layout_height="100dp"-->
+<!--                                    android:scaleType="fitXY"-->
+<!--                                    android:src="@drawable/document" />-->
+
+<!--                                <TextView-->
+<!--                                    android:layout_width="match_parent"-->
+<!--                                    android:layout_height="wrap_content"-->
+<!--                                    android:text="Plan"-->
+<!--                                    android:textSize="18sp"-->
+<!--                                    android:textStyle="bold"-->
+<!--                                    android:gravity="center" />-->
+<!--                            </LinearLayout>-->
+<!--                        </androidx.cardview.widget.CardView>-->
+<!--                    </LinearLayout>-->
+
+<!--                </GridLayout>-->
+<!--            </ScrollView>-->
+
+
+
+
+
+
+
+
+
+<!--        </LinearLayout>-->
+
+
+<!--    </ScrollView>-->
+
+
+
+
